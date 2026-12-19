@@ -10,7 +10,7 @@ public class Task11 {
 
         private static final String[] MONTH_NAMES = {
                 "", "January", "February", "March", "April", "May", "June",
-                "July", "August", "September", "October", "November", "December"
+                "July",  "August", "September", "October", "November", "December"
         };
 
         private static final int[] DAYS_IN_MONTH = {
